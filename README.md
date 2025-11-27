@@ -1,18 +1,23 @@
 # 🏅 Sports Legends Guessing Game
 
-An interactive and visually engaging quiz game built with **Python** and **Pygame**, where players guess famous sports legends across three exciting categories: **Tennis**, **Premier League**, and **Athletics**.
+An interactive and visually engaging quiz game built with **Python** and **Pygame**, where players guess famous sports legends from three exciting categories:  
+**🎾 Tennis**, **⚽ Premier League**, and **🏃 Athletics**.
 
-The game includes a **countdown timer**, **hint system**, **scoring rules**, **medal awards**, and a **persistent high score system** using JSON storage.
+The game includes a **countdown timer**, **hint system**, **scoring rules**, **medal awards**, and a **persistent high score system** using JSON storage — all wrapped in a clean and polished UI.
 
 ---
 
-## 🎮 Game Screenshots
+## 📸 Game Screenshots
 
 | Menu Screen | Category Selection |
 |-------------|--------------------|
 | ![](screenshots/menu_screen.png) | ![](screenshots/category_selection.png) |
 
-| Gameplay Screen | Results Screen |
+| Gameplay Screen | Question Input |
+|------------------|---------------|
+| ![](screenshots/field.png) | ![](screenshots/question.png) |
+
+| Number of Questions | Results Screen |
 |------------------|---------------|
 | ![](screenshots/gameplay_screen.png) | ![](screenshots/results_screen.png) |
 
@@ -20,25 +25,23 @@ The game includes a **countdown timer**, **hint system**, **scoring rules**, **m
 
 ## 🚀 Features
 
-✔ Elegant menu interface with hover, shadows, and highlight effects  
-✔ Player name input before game starts  
-✔ Three categories: **Tennis**, **Premier League**, **Athletics**  
-✔ Choose number of questions: **5, 10, 15, 20**  
+✔ Elegant menu interface with hover, shadows, borders, and animations  
+✔ Player name entry before starting the quiz  
+✔ Three realistic sports categories  
+✔ Select number of questions: **5, 10, 15, 20**  
 ✔ Countdown timer and automatic question skip  
-✔ Hint system (but reduces score!)  
-✔ Accurate scoring system (with penalty logic)  
-✔ Award medals based on performance (Gold, Silver, Bronze)  
+✔ **Hint system** (penalty applied!)  
+✔ Point-based scoring system  
+✔ Medals awarded (Gold 🥇 | Silver 🥈 | Bronze 🥉)  
 ✔ High score saved using `highscore.json`  
-✔ Play Again / Main Menu / Exit options after game  
-✔ Fully polished UI and footer branding  
+✔ Play Again / Main Menu / Exit functionality  
+✔ Fully polished UI with footer branding  
 
 ---
 
-## 📦 How to Run the Game
+## 📦 Download or Clone the Project
 
-### 1️⃣ Install Python (if not installed)  
-Download from https://python.org (Recommended: Python 3.10 or above)
-
-### 2️⃣ Install Required Library
+### 🔹 Option 1 — Clone using Git
 ```bash
-pip install pygame
+git clone https://github.com/YourGitHubUsername/SportsLegendsPygame.git
+cd SportsLegendsPygame
